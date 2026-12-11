@@ -1,0 +1,14 @@
+<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>MEP Hangers</Name>
+        <Assembly>MEP_Hangers\MEP_Hangers.dll</Assembly>
+        <AddInId>8A2F6AC3-94D5-4E85-AD4D-64EE6B6FE614</AddInId>
+        <FullClassName>MEP_Hangers.App</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription>JSE Engineering</VendorDescription>
+        <VendorEmail></VendorEmail>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>True</UseRevitContext>
+    </ManifestSettings>
+</RevitAddIns>
